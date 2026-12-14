@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://suryansh11singh2012-arch.github.io/sketchday-studio/sitemap.xml
