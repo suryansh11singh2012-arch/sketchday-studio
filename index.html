@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f4f1" />
+  <title>Sketchday — Draw a little every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Sketchday home"><span class="brand-mark">✳</span><span>sketchday<span class="brand-dot">.</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#home"><span class="nav-icon">⌂</span> Home</a>
+        <a class="nav-item" href="#challenge"><span class="nav-icon">◷</span> Daily challenge <span class="nav-count">1</span></a>
+        <a class="nav-item" href="#lessons"><span class="nav-icon">▤</span> Tutorials</a>
+        <a class="nav-item" href="#canvas"><span class="nav-icon">✎</span> My canvas</a>
+      </nav>
+      <div class="side-label explore-label">EXPLORE BY STYLE</div>
+      <nav class="style-nav" aria-label="Explore tutorials">
+        <a href="#lessons" data-filter="All sketches"><i class="style-dot all-dot">✳</i> All sketches</a>
+        <a href="#lessons" data-filter="Characters"><i class="style-dot coral-dot"></i> Characters</a>
+        <a href="#lessons" data-filter="Expressions"><i class="style-dot blue-dot"></i> Expressions</a>
+        <a href="#lessons" data-filter="Poses &amp; hands"><i class="style-dot yellow-dot"></i> Poses &amp; hands</a>
+        <a href="#lessons" data-filter="Hair &amp; outfits"><i class="style-dot green-dot"></i> Hair &amp; outfits</a>
+        <a href="#lessons" data-filter="Nature"><i class="style-dot nature-dot">❀</i> Nature studies</a>
+        <a href="#lessons" data-filter="Anime series"><i class="style-dot blue-dot">☆</i> Anime series</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><div class="streak-top"><span class="flame">♨</span><span class="streak-num">3 day streak</span><span class="streak-spark">✦</span></div><p>You’re building a lovely habit. Keep going!</p><div class="week-dots"><span class="done">M</span><span class="done">T</span><span class="today">W</span><span>T</span><span>F</span><span>S</span><span>S</span></div></div>
+        <div class="profile"><div class="avatar" id="profileInitial">A</div><div><strong id="profileName">Sketchday Artist</strong><small id="profileStatus">Guest studio</small></div><button class="more-btn" id="signOut" aria-label="Sign out" title="Sign out">↪</button></div>
+      </div>
+    </aside>
+
+    <main id="home" class="main-content">
+      <header class="topbar"><button class="mobile-menu" aria-label="Open menu">☰</button><div class="breadcrumb">Your studio <span>/</span> <strong>Home</strong></div><div class="top-actions"><button class="icon-btn" id="notificationsButton" aria-label="Notifications" aria-expanded="false">♧<i></i></button><div class="notifications-popover" id="notificationsPopover" hidden><strong>You are all caught up</strong><p>Keep your 3-day drawing streak going with today’s sketch.</p></div><div class="top-avatar" id="topAvatar">A</div></div></header>
+      <div class="content-wrap">
+        <section class="welcome-row"><div><div class="eyebrow"><span id="todayDate"></span> <span class="tiny-spark">✦</span></div><h1 id="welcomeGreeting">Hey there, ready to draw? <span>✿</span></h1><p class="welcome-sub">A little practice goes a long way. Let’s make something today.</p></div><div class="welcome-note"><span>✦</span><p>Make a mark.<br><strong>Make it yours.</strong></p></div></section>
+
+        <section class="challenge-section" id="challenge">
+          <div class="section-heading"><div><span class="section-kicker">YOUR DAILY DOODLE</span><h2>Today’s challenge</h2></div><a href="#lessons" class="text-link">View all challenges <span>↗</span></a></div>
+          <article class="challenge-card">
+            <div class="challenge-copy"><div class="challenge-meta"><span class="pill today-pill"><i></i> TODAY’S PICK</span><span class="time-meta">◷ &nbsp;25–30 min</span></div><h3>Graphite anime<br><em>portrait study.</em></h3><p>Build a detailed pencil portrait from your own rough guides. Work from the head angle to expressive eyes, layered hair, clothing, and soft graphite shadows.</p><div class="challenge-tags"><span>✿ &nbsp;Four guided steps</span><span>♡ &nbsp;Pencil &amp; shading</span></div><button class="primary-btn" id="startChallenge">Start drawing <span>↗</span></button></div>
+            <div class="challenge-art"><div class="art-stamp stamp-one">✿</div><div class="daily-note">Light, line<br>and texture <span>↗</span></div><img class="hero-reference" src="references/uniform-portrait.jpg" alt="Detailed graphite anime portrait with layered hair and a high collar"><div class="art-doodle d1">✧</div><div class="art-doodle d2">♡</div><div class="art-doodle d3">〰</div><div class="art-blob"></div></div>
+            <div class="challenge-steps"><div class="steps-title">A SNEAK PEEK AT THE STEPS <a href="#lessons">See tutorial ↗</a></div><div class="step-previews"><div class="mini-step"><div class="mini-drawing step-1"><span></span></div><small><b>01</b> &nbsp;Head angle & guides</small></div><div class="mini-step"><div class="mini-drawing step-2"><span></span></div><small><b>02</b> &nbsp;Face & eye placement</small></div><div class="mini-step"><div class="mini-drawing step-3"><span></span></div><small><b>03</b> &nbsp;Hair &amp; clothing shapes</small></div><div class="mini-step"><div class="mini-drawing step-4"><span></span></div><small><b>04</b> &nbsp;Layer graphite shadows</small></div></div></div>
+          </article>
+        </section>
+
+        <section class="tutorial-section" id="lessons"><div class="section-heading"><div><span class="section-kicker">PICK UP A PENCIL</span><h2>Explore tutorials</h2></div><a href="#lessons" class="text-link">Browse all <span>↗</span></a></div><div class="nature-feature" id="natureFeature"><div class="nature-feature-heading"><div><span class="section-kicker">LANDSCAPE SKETCHES</span><h3>Nature studies</h3></div><p>Mountains, forests, lakes, and flowing rivers</p></div><div class="tutorial-grid" id="natureGrid"></div></div><div class="filter-row"><div class="filter-tabs"><button class="filter active" data-category="All">All</button><button class="filter" data-category="Characters">Characters</button><button class="filter" data-category="Expressions">Expressions</button><button class="filter" data-category="Poses">Poses &amp; hands</button><button class="filter" data-category="Hair">Hair &amp; outfits</button><button class="filter" data-category="Nature">Nature</button><button class="filter" data-category="Anime series">Anime series</button></div><button class="sort-btn">Newest first &nbsp;⌄</button></div><div class="tutorial-grid" id="tutorialGrid"></div><button class="load-more">Show more tutorials <span>↓</span></button></section>
+        <section class="canvas-section" id="canvas"><div class="canvas-head"><div><span class="section-kicker">YOUR LITTLE CORNER</span><h2>Make it your own</h2><p>Warm up with a blank page. Your sketches stay right here in your browser.</p></div><div class="canvas-tools"><button id="brushTool" class="tool active" title="Brush">✎</button><button id="eraserTool" class="tool" title="Eraser">◩</button><input type="color" id="brushColor" value="#514548" title="Brush color"><input type="range" id="brushSize" min="2" max="28" value="6" title="Brush size"><button class="clear-btn" id="clearCanvas">Clear</button></div></div><div class="canvas-wrap"><canvas id="drawingCanvas"></canvas><span class="canvas-hint" id="canvasHint">Your canvas is ready whenever you are ✦</span></div></section>
+        <footer>Made for the love of doodling <span>♡</span><span class="footer-right">Take it one line at a time.</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="auth-overlay" id="authOverlay" aria-hidden="false"><section class="auth-card" role="dialog" aria-modal="true" aria-labelledby="authTitle"><a class="brand auth-brand" href="#home"><span class="brand-mark">✳</span><span>sketchday<span class="brand-dot">.</span></span></a><span class="section-kicker">WELCOME TO YOUR STUDIO</span><h1 id="authTitle">Make room to draw.</h1><p class="auth-copy" id="authCopy">Save your place and come back to your sketches on this device.</p><div id="authChoices"><button class="google-button" id="googleSignIn"><span class="google-g">G</span> Continue with Google</button><p class="auth-notice" id="authNotice" hidden>Google sign-in isn’t connected yet. This site won’t collect or store your Google password.</p><div class="auth-divider"><span></span>or<span></span></div><button class="guest-button" id="guestSignIn">Continue as guest</button><p class="auth-footnote">You’ll set up a small profile next. No password is needed.</p></div><form class="profile-setup" id="profileSetup" hidden><div class="profile-field"><label for="profileUsername">What should Sketchday call you?</label><input id="profileUsername" name="username" type="text" maxlength="24" autocomplete="nickname" placeholder="MochiSketches" required></div><div class="profile-field"><label for="profileAge">Your age</label><input id="profileAge" name="age" type="number" min="1" max="120" inputmode="numeric" placeholder="Age in years" required></div><div class="profile-field"><label for="profileEmail">Email address <span>(optional for guests)</span></label><input id="profileEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div><p class="profile-privacy">Your username, age, and email stay in this browser. This version has no account database.</p><div id="googleVoiceControls" hidden><label class="voice-option" for="voiceWelcome"><input id="voiceWelcome" type="checkbox" checked><span>Say a welcome out loud</span></label><div class="voice-actions"><button class="voice-preview" type="button" id="previewVoice">Hear a sample</button><span id="voiceStatus" aria-live="polite"></span></div></div><button class="guest-button profile-submit" type="submit">Let’s draw ✨</button><button class="profile-back" type="button" id="backToSignIn">Back to sign in</button></form></section></div>
+  <div class="modal-backdrop" id="lessonModal" aria-hidden="true"><section class="lesson-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Close tutorial">×</button><div class="modal-art" id="modalArt"></div><div class="modal-content"><span class="section-kicker" id="modalKicker">STEP BY STEP</span><h2 id="modalTitle">Let’s draw together</h2><p id="modalDesc"></p><div class="step-track" id="stepTrack"></div><div class="modal-controls"><button class="modal-prev" id="prevStep">← &nbsp;Previous</button><span id="stepCount">1 / 4</span><button class="primary-btn" id="nextStep">Next step &nbsp;→</button></div><button class="draw-along" id="drawAlong">Open a blank canvas &nbsp;↗</button></div></section></div>
+  <script src="auth.js"></script><script src="app.js"></script>
+</body>
+</html>
